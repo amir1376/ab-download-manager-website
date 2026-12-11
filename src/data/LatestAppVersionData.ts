@@ -165,7 +165,7 @@ export type VersionData = {
 export function isBrowserExtensionSupportedInThisPlatform(
     platform: PossiblePlatformsType
 ): boolean {
-    return platform !== "android"
+    return true
 }
 
 const defaultVersionData: {

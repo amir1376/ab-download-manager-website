@@ -24,6 +24,13 @@ const DefinedDonationMethods: DonationMethod[] = [
         "address": "UQAAPTagY3Y9XWJc9IMYGFYdVHugoBV_Xa3OjdsBHax69eYg"
     },
     {
+        "id": "tether-bep-20",
+        "name": "Tether (BEP-20)",
+        "icon": "cryptocurrency-color:usdt",
+        "type": "crypto",
+        "address": "0x16e642eDEfc46555C0eF10D09Cf6FE2a53433D9f"
+    },
+    {
         "id": "tether-trc20",
         "name": "Tether (TRC20)",
         "icon": "cryptocurrency-color:usdt",
